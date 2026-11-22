@@ -1,6 +1,6 @@
 {
-  "version": "1.12.7",
-  "file": "fw/murmur-1.12.7.bin",
-  "size": 2362400,
-  "sha256": "a4599ca68227f4898ebb2b540732a03071d20ab75ae80787b31538c6b68ba9a9"
+  "version": "1.12.8",
+  "file": "fw/murmur-1.12.8.bin",
+  "size": 2362032,
+  "sha256": "76bb311a35f4f83bb9c6329a12418203341aa7f09bc6b48f2573380d305d9a23"
 }
